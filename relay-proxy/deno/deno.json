@@ -1,0 +1,9 @@
+{
+  "deploy": {
+    "runtimeMode": "dynamic",
+    "entrypoint": "main.ts"
+  },
+  "tasks": {
+    "test": "deno test --allow-net=127.0.0.1 --allow-env=UPSTREAM_BASE,UPSTREAM_TIMEOUT_MS,HEALTH_UPSTREAM_TIMEOUT_MS"
+  }
+}

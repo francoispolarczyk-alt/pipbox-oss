@@ -1,0 +1,8 @@
+{
+  "name": "pipbox-relay-proxy-vercel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/handler.test.mjs"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "functions": {
+    "api/proxy.js": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    { "source": "/health", "destination": "/api/proxy" },
+    { "source": "/v1/(.*)", "destination": "/api/proxy" }
+  ]
+}

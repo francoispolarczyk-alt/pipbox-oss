@@ -1,0 +1,396 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="1560" viewBox="0 0 1380 1560" role="img" aria-labelledby="title desc">
+<title id="title">Previous ESP32 breadboard coordinate map, before board moved</title>
+<desc id="desc">Historical placement only. ESP32 has since moved to rows 16 through 30; do not use this diagram for new wiring.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;fill:#17212b}.title{font-size:28px;font-weight:700}.sub{font-size:16px;fill:#465465}.label{font-size:13px;font-weight:600}.small{font-size:12px}.head{font-size:14px;font-weight:700}.row{font-size:12px;fill:#64748b}.board{fill:#f8fafc;stroke:#94a3b8;stroke-width:2}.hole{fill:#fff;stroke:#a8b4c2;stroke-width:1.2}.used-wire{fill:#f97316;stroke:#9a3412;stroke-width:1.4}.part{fill:#16a34a;stroke:#14532d;stroke-width:1.4}.esp-pin{fill:#2563eb;stroke:#1e3a8a;stroke-width:1.2}.blocked{fill:#cbd5e1;fill-opacity:.75;stroke:#475569;stroke-width:2}.trench{fill:#e2e8f0}.card{fill:#fff;stroke:#cbd5e1;stroke-width:1.5}
+</style>
+<rect width="1380" height="1560" fill="#fff"/>
+<text x="40" y="48" class="title">Previous breadboard map — do not use for new wires</text>
+<text x="40" y="76" class="sub">ESP32 has since moved to rows 16–30. This diagram shows its old row-10–24 position.</text>
+<rect x="120" y="125" width="900" height="1270" rx="18" class="board"/>
+<rect x="555" y="155" width="70" height="1200" class="trench"/>
+<text x="590" y="143" text-anchor="middle" class="small">centre gap</text>
+<text x="305" y="143" text-anchor="middle" class="head">A–E connected within each row</text>
+<text x="820" y="143" text-anchor="middle" class="head">F–J connected within each row</text>
+<text x="220" y="178" class="head" text-anchor="middle">A</text>
+<text x="280" y="178" class="head" text-anchor="middle">B</text>
+<text x="340" y="178" class="head" text-anchor="middle">C</text>
+<text x="400" y="178" class="head" text-anchor="middle">D</text>
+<text x="460" y="178" class="head" text-anchor="middle">E</text>
+<text x="650" y="178" class="head" text-anchor="middle">F</text>
+<text x="710" y="178" class="head" text-anchor="middle">G</text>
+<text x="770" y="178" class="head" text-anchor="middle">H</text>
+<text x="830" y="178" class="head" text-anchor="middle">I</text>
+<text x="890" y="178" class="head" text-anchor="middle">J</text>
+<g id="holes">
+<text x="150" y="204" class="row">1</text>
+<circle cx="220" cy="200" r="7" class="hole"><title>A1</title></circle>
+<circle cx="280" cy="200" r="7" class="hole"><title>B1</title></circle>
+<circle cx="340" cy="200" r="7" class="hole"><title>C1</title></circle>
+<circle cx="400" cy="200" r="10" class="used-wire"><title>D1: jumper</title></circle>
+<circle cx="460" cy="200" r="10" class="part"><title>E1: button</title></circle>
+<circle cx="650" cy="200" r="10" class="part"><title>F1: button</title></circle>
+<circle cx="710" cy="200" r="7" class="hole"><title>G1</title></circle>
+<circle cx="770" cy="200" r="7" class="hole"><title>H1</title></circle>
+<circle cx="830" cy="200" r="7" class="hole"><title>I1</title></circle>
+<circle cx="890" cy="200" r="7" class="hole"><title>J1</title></circle>
+<text x="150" y="243" class="row">2</text>
+<circle cx="220" cy="239" r="7" class="hole"><title>A2</title></circle>
+<circle cx="280" cy="239" r="7" class="hole"><title>B2</title></circle>
+<circle cx="340" cy="239" r="7" class="hole"><title>C2</title></circle>
+<circle cx="400" cy="239" r="7" class="hole"><title>D2</title></circle>
+<circle cx="460" cy="239" r="7" class="hole"><title>E2</title></circle>
+<circle cx="650" cy="239" r="7" class="hole"><title>F2</title></circle>
+<circle cx="710" cy="239" r="7" class="hole"><title>G2</title></circle>
+<circle cx="770" cy="239" r="7" class="hole"><title>H2</title></circle>
+<circle cx="830" cy="239" r="7" class="hole"><title>I2</title></circle>
+<circle cx="890" cy="239" r="7" class="hole"><title>J2</title></circle>
+<text x="150" y="282" class="row">3</text>
+<circle cx="220" cy="278" r="7" class="hole"><title>A3</title></circle>
+<circle cx="280" cy="278" r="7" class="hole"><title>B3</title></circle>
+<circle cx="340" cy="278" r="7" class="hole"><title>C3</title></circle>
+<circle cx="400" cy="278" r="7" class="hole"><title>D3</title></circle>
+<circle cx="460" cy="278" r="10" class="part"><title>E3: button</title></circle>
+<circle cx="650" cy="278" r="10" class="part"><title>F3: button</title></circle>
+<circle cx="710" cy="278" r="7" class="hole"><title>G3</title></circle>
+<circle cx="770" cy="278" r="10" class="used-wire"><title>H3: GPIO27 jumper</title></circle>
+<circle cx="830" cy="278" r="7" class="hole"><title>I3</title></circle>
+<circle cx="890" cy="278" r="7" class="hole"><title>J3</title></circle>
+<text x="150" y="321" class="row">4</text>
+<circle cx="220" cy="317" r="7" class="hole"><title>A4</title></circle>
+<circle cx="280" cy="317" r="7" class="hole"><title>B4</title></circle>
+<circle cx="340" cy="317" r="7" class="hole"><title>C4</title></circle>
+<circle cx="400" cy="317" r="10" class="used-wire"><title>D4: jumper</title></circle>
+<circle cx="460" cy="317" r="10" class="part"><title>E4: LED+</title></circle>
+<circle cx="650" cy="317" r="7" class="hole"><title>F4</title></circle>
+<circle cx="710" cy="317" r="7" class="hole"><title>G4</title></circle>
+<circle cx="770" cy="317" r="7" class="hole"><title>H4</title></circle>
+<circle cx="830" cy="317" r="7" class="hole"><title>I4</title></circle>
+<circle cx="890" cy="317" r="7" class="hole"><title>J4</title></circle>
+<text x="150" y="360" class="row">5</text>
+<circle cx="220" cy="356" r="7" class="hole"><title>A5</title></circle>
+<circle cx="280" cy="356" r="7" class="hole"><title>B5</title></circle>
+<circle cx="340" cy="356" r="7" class="hole"><title>C5</title></circle>
+<circle cx="400" cy="356" r="10" class="part"><title>D5: 220R</title></circle>
+<circle cx="460" cy="356" r="10" class="part"><title>E5: LED-</title></circle>
+<circle cx="650" cy="356" r="7" class="hole"><title>F5</title></circle>
+<circle cx="710" cy="356" r="7" class="hole"><title>G5</title></circle>
+<circle cx="770" cy="356" r="7" class="hole"><title>H5</title></circle>
+<circle cx="830" cy="356" r="7" class="hole"><title>I5</title></circle>
+<circle cx="890" cy="356" r="7" class="hole"><title>J5</title></circle>
+<text x="150" y="399" class="row">6</text>
+<circle cx="220" cy="395" r="7" class="hole"><title>A6</title></circle>
+<circle cx="280" cy="395" r="7" class="hole"><title>B6</title></circle>
+<circle cx="340" cy="395" r="10" class="part"><title>C6: resistor</title></circle>
+<circle cx="400" cy="395" r="10" class="used-wire"><title>D6: jumper</title></circle>
+<circle cx="460" cy="395" r="10" class="used-wire"><title>E6: ground tap</title></circle>
+<circle cx="650" cy="395" r="7" class="hole"><title>F6</title></circle>
+<circle cx="710" cy="395" r="7" class="hole"><title>G6</title></circle>
+<circle cx="770" cy="395" r="7" class="hole"><title>H6</title></circle>
+<circle cx="830" cy="395" r="7" class="hole"><title>I6</title></circle>
+<circle cx="890" cy="395" r="7" class="hole"><title>J6</title></circle>
+<text x="150" y="438" class="row">7</text>
+<circle cx="220" cy="434" r="7" class="hole"><title>A7</title></circle>
+<circle cx="280" cy="434" r="7" class="hole"><title>B7</title></circle>
+<circle cx="340" cy="434" r="7" class="hole"><title>C7</title></circle>
+<circle cx="400" cy="434" r="7" class="hole"><title>D7</title></circle>
+<circle cx="460" cy="434" r="7" class="hole"><title>E7</title></circle>
+<circle cx="650" cy="434" r="7" class="hole"><title>F7</title></circle>
+<circle cx="710" cy="434" r="7" class="hole"><title>G7</title></circle>
+<circle cx="770" cy="434" r="7" class="hole"><title>H7</title></circle>
+<circle cx="830" cy="434" r="7" class="hole"><title>I7</title></circle>
+<circle cx="890" cy="434" r="7" class="hole"><title>J7</title></circle>
+<text x="150" y="477" class="row">8</text>
+<circle cx="220" cy="473" r="7" class="hole"><title>A8</title></circle>
+<circle cx="280" cy="473" r="7" class="hole"><title>B8</title></circle>
+<circle cx="340" cy="473" r="7" class="hole"><title>C8</title></circle>
+<circle cx="400" cy="473" r="7" class="hole"><title>D8</title></circle>
+<circle cx="460" cy="473" r="7" class="hole"><title>E8</title></circle>
+<circle cx="650" cy="473" r="7" class="hole"><title>F8</title></circle>
+<circle cx="710" cy="473" r="7" class="hole"><title>G8</title></circle>
+<circle cx="770" cy="473" r="7" class="hole"><title>H8</title></circle>
+<circle cx="830" cy="473" r="7" class="hole"><title>I8</title></circle>
+<circle cx="890" cy="473" r="7" class="hole"><title>J8</title></circle>
+<text x="150" y="516" class="row">9</text>
+<circle cx="220" cy="512" r="7" class="hole"><title>A9</title></circle>
+<circle cx="280" cy="512" r="7" class="hole"><title>B9</title></circle>
+<circle cx="340" cy="512" r="7" class="hole"><title>C9</title></circle>
+<circle cx="400" cy="512" r="7" class="hole"><title>D9</title></circle>
+<circle cx="460" cy="512" r="7" class="hole"><title>E9</title></circle>
+<circle cx="650" cy="512" r="7" class="hole"><title>F9</title></circle>
+<circle cx="710" cy="512" r="7" class="hole"><title>G9</title></circle>
+<circle cx="770" cy="512" r="7" class="hole"><title>H9</title></circle>
+<circle cx="830" cy="512" r="7" class="hole"><title>I9</title></circle>
+<circle cx="890" cy="512" r="7" class="hole"><title>J9</title></circle>
+<text x="150" y="555" class="row">10</text>
+<circle cx="220" cy="551" r="7" class="hole"><title>A10</title></circle>
+<circle cx="280" cy="551" r="8" class="esp-pin"><title>B10</title></circle>
+<circle cx="340" cy="551" r="7" class="hole"><title>C10</title></circle>
+<circle cx="400" cy="551" r="7" class="hole"><title>D10</title></circle>
+<circle cx="460" cy="551" r="7" class="hole"><title>E10</title></circle>
+<circle cx="650" cy="551" r="7" class="hole"><title>F10</title></circle>
+<circle cx="710" cy="551" r="7" class="hole"><title>G10</title></circle>
+<circle cx="770" cy="551" r="7" class="hole"><title>H10</title></circle>
+<circle cx="830" cy="551" r="7" class="hole"><title>I10</title></circle>
+<circle cx="890" cy="551" r="8" class="esp-pin"><title>J10</title></circle>
+<text x="150" y="594" class="row">11</text>
+<circle cx="220" cy="590" r="7" class="hole"><title>A11</title></circle>
+<circle cx="280" cy="590" r="8" class="esp-pin"><title>B11</title></circle>
+<circle cx="340" cy="590" r="7" class="hole"><title>C11</title></circle>
+<circle cx="400" cy="590" r="7" class="hole"><title>D11</title></circle>
+<circle cx="460" cy="590" r="7" class="hole"><title>E11</title></circle>
+<circle cx="650" cy="590" r="7" class="hole"><title>F11</title></circle>
+<circle cx="710" cy="590" r="7" class="hole"><title>G11</title></circle>
+<circle cx="770" cy="590" r="7" class="hole"><title>H11</title></circle>
+<circle cx="830" cy="590" r="7" class="hole"><title>I11</title></circle>
+<circle cx="890" cy="590" r="8" class="esp-pin"><title>J11</title></circle>
+<text x="150" y="633" class="row">12</text>
+<circle cx="220" cy="629" r="7" class="hole"><title>A12</title></circle>
+<circle cx="280" cy="629" r="8" class="esp-pin"><title>B12</title></circle>
+<circle cx="340" cy="629" r="7" class="hole"><title>C12</title></circle>
+<circle cx="400" cy="629" r="7" class="hole"><title>D12</title></circle>
+<circle cx="460" cy="629" r="7" class="hole"><title>E12</title></circle>
+<circle cx="650" cy="629" r="7" class="hole"><title>F12</title></circle>
+<circle cx="710" cy="629" r="7" class="hole"><title>G12</title></circle>
+<circle cx="770" cy="629" r="7" class="hole"><title>H12</title></circle>
+<circle cx="830" cy="629" r="7" class="hole"><title>I12</title></circle>
+<circle cx="890" cy="629" r="8" class="esp-pin"><title>J12</title></circle>
+<text x="150" y="672" class="row">13</text>
+<circle cx="220" cy="668" r="7" class="hole"><title>A13</title></circle>
+<circle cx="280" cy="668" r="8" class="esp-pin"><title>B13</title></circle>
+<circle cx="340" cy="668" r="7" class="hole"><title>C13</title></circle>
+<circle cx="400" cy="668" r="7" class="hole"><title>D13</title></circle>
+<circle cx="460" cy="668" r="7" class="hole"><title>E13</title></circle>
+<circle cx="650" cy="668" r="7" class="hole"><title>F13</title></circle>
+<circle cx="710" cy="668" r="7" class="hole"><title>G13</title></circle>
+<circle cx="770" cy="668" r="7" class="hole"><title>H13</title></circle>
+<circle cx="830" cy="668" r="7" class="hole"><title>I13</title></circle>
+<circle cx="890" cy="668" r="8" class="esp-pin"><title>J13</title></circle>
+<text x="150" y="711" class="row">14</text>
+<circle cx="220" cy="707" r="7" class="hole"><title>A14</title></circle>
+<circle cx="280" cy="707" r="8" class="esp-pin"><title>B14</title></circle>
+<circle cx="340" cy="707" r="7" class="hole"><title>C14</title></circle>
+<circle cx="400" cy="707" r="7" class="hole"><title>D14</title></circle>
+<circle cx="460" cy="707" r="7" class="hole"><title>E14</title></circle>
+<circle cx="650" cy="707" r="7" class="hole"><title>F14</title></circle>
+<circle cx="710" cy="707" r="7" class="hole"><title>G14</title></circle>
+<circle cx="770" cy="707" r="7" class="hole"><title>H14</title></circle>
+<circle cx="830" cy="707" r="7" class="hole"><title>I14</title></circle>
+<circle cx="890" cy="707" r="8" class="esp-pin"><title>J14</title></circle>
+<text x="150" y="750" class="row">15</text>
+<circle cx="220" cy="746" r="7" class="hole"><title>A15</title></circle>
+<circle cx="280" cy="746" r="8" class="esp-pin"><title>B15</title></circle>
+<circle cx="340" cy="746" r="7" class="hole"><title>C15</title></circle>
+<circle cx="400" cy="746" r="7" class="hole"><title>D15</title></circle>
+<circle cx="460" cy="746" r="7" class="hole"><title>E15</title></circle>
+<circle cx="650" cy="746" r="7" class="hole"><title>F15</title></circle>
+<circle cx="710" cy="746" r="7" class="hole"><title>G15</title></circle>
+<circle cx="770" cy="746" r="7" class="hole"><title>H15</title></circle>
+<circle cx="830" cy="746" r="7" class="hole"><title>I15</title></circle>
+<circle cx="890" cy="746" r="8" class="esp-pin"><title>J15</title></circle>
+<text x="150" y="789" class="row">16</text>
+<circle cx="220" cy="785" r="7" class="hole"><title>A16</title></circle>
+<circle cx="280" cy="785" r="8" class="esp-pin"><title>B16</title></circle>
+<circle cx="340" cy="785" r="7" class="hole"><title>C16</title></circle>
+<circle cx="400" cy="785" r="7" class="hole"><title>D16</title></circle>
+<circle cx="460" cy="785" r="7" class="hole"><title>E16</title></circle>
+<circle cx="650" cy="785" r="7" class="hole"><title>F16</title></circle>
+<circle cx="710" cy="785" r="7" class="hole"><title>G16</title></circle>
+<circle cx="770" cy="785" r="7" class="hole"><title>H16</title></circle>
+<circle cx="830" cy="785" r="7" class="hole"><title>I16</title></circle>
+<circle cx="890" cy="785" r="8" class="esp-pin"><title>J16</title></circle>
+<text x="150" y="828" class="row">17</text>
+<circle cx="220" cy="824" r="7" class="hole"><title>A17</title></circle>
+<circle cx="280" cy="824" r="8" class="esp-pin"><title>B17</title></circle>
+<circle cx="340" cy="824" r="7" class="hole"><title>C17</title></circle>
+<circle cx="400" cy="824" r="7" class="hole"><title>D17</title></circle>
+<circle cx="460" cy="824" r="7" class="hole"><title>E17</title></circle>
+<circle cx="650" cy="824" r="7" class="hole"><title>F17</title></circle>
+<circle cx="710" cy="824" r="7" class="hole"><title>G17</title></circle>
+<circle cx="770" cy="824" r="7" class="hole"><title>H17</title></circle>
+<circle cx="830" cy="824" r="7" class="hole"><title>I17</title></circle>
+<circle cx="890" cy="824" r="8" class="esp-pin"><title>J17</title></circle>
+<text x="150" y="867" class="row">18</text>
+<circle cx="220" cy="863" r="7" class="hole"><title>A18</title></circle>
+<circle cx="280" cy="863" r="8" class="esp-pin"><title>B18</title></circle>
+<circle cx="340" cy="863" r="7" class="hole"><title>C18</title></circle>
+<circle cx="400" cy="863" r="7" class="hole"><title>D18</title></circle>
+<circle cx="460" cy="863" r="7" class="hole"><title>E18</title></circle>
+<circle cx="650" cy="863" r="7" class="hole"><title>F18</title></circle>
+<circle cx="710" cy="863" r="7" class="hole"><title>G18</title></circle>
+<circle cx="770" cy="863" r="7" class="hole"><title>H18</title></circle>
+<circle cx="830" cy="863" r="7" class="hole"><title>I18</title></circle>
+<circle cx="890" cy="863" r="8" class="esp-pin"><title>J18</title></circle>
+<text x="150" y="906" class="row">19</text>
+<circle cx="220" cy="902" r="10" class="used-wire"><title>A19: GPIO27 tap</title></circle>
+<circle cx="280" cy="902" r="8" class="esp-pin"><title>B19</title></circle>
+<circle cx="340" cy="902" r="7" class="hole"><title>C19</title></circle>
+<circle cx="400" cy="902" r="7" class="hole"><title>D19</title></circle>
+<circle cx="460" cy="902" r="7" class="hole"><title>E19</title></circle>
+<circle cx="650" cy="902" r="7" class="hole"><title>F19</title></circle>
+<circle cx="710" cy="902" r="7" class="hole"><title>G19</title></circle>
+<circle cx="770" cy="902" r="7" class="hole"><title>H19</title></circle>
+<circle cx="830" cy="902" r="7" class="hole"><title>I19</title></circle>
+<circle cx="890" cy="902" r="8" class="esp-pin"><title>J19</title></circle>
+<text x="150" y="945" class="row">20</text>
+<circle cx="220" cy="941" r="7" class="hole"><title>A20</title></circle>
+<circle cx="280" cy="941" r="8" class="esp-pin"><title>B20</title></circle>
+<circle cx="340" cy="941" r="7" class="hole"><title>C20</title></circle>
+<circle cx="400" cy="941" r="7" class="hole"><title>D20</title></circle>
+<circle cx="460" cy="941" r="7" class="hole"><title>E20</title></circle>
+<circle cx="650" cy="941" r="7" class="hole"><title>F20</title></circle>
+<circle cx="710" cy="941" r="7" class="hole"><title>G20</title></circle>
+<circle cx="770" cy="941" r="7" class="hole"><title>H20</title></circle>
+<circle cx="830" cy="941" r="7" class="hole"><title>I20</title></circle>
+<circle cx="890" cy="941" r="8" class="esp-pin"><title>J20</title></circle>
+<text x="150" y="984" class="row">21</text>
+<circle cx="220" cy="980" r="7" class="hole"><title>A21</title></circle>
+<circle cx="280" cy="980" r="8" class="esp-pin"><title>B21</title></circle>
+<circle cx="340" cy="980" r="7" class="hole"><title>C21</title></circle>
+<circle cx="400" cy="980" r="7" class="hole"><title>D21</title></circle>
+<circle cx="460" cy="980" r="7" class="hole"><title>E21</title></circle>
+<circle cx="650" cy="980" r="7" class="hole"><title>F21</title></circle>
+<circle cx="710" cy="980" r="7" class="hole"><title>G21</title></circle>
+<circle cx="770" cy="980" r="7" class="hole"><title>H21</title></circle>
+<circle cx="830" cy="980" r="7" class="hole"><title>I21</title></circle>
+<circle cx="890" cy="980" r="8" class="esp-pin"><title>J21</title></circle>
+<text x="150" y="1023" class="row">22</text>
+<circle cx="220" cy="1019" r="10" class="used-wire"><title>A22: GPIO13 tap</title></circle>
+<circle cx="280" cy="1019" r="8" class="esp-pin"><title>B22</title></circle>
+<circle cx="340" cy="1019" r="7" class="hole"><title>C22</title></circle>
+<circle cx="400" cy="1019" r="7" class="hole"><title>D22</title></circle>
+<circle cx="460" cy="1019" r="7" class="hole"><title>E22</title></circle>
+<circle cx="650" cy="1019" r="7" class="hole"><title>F22</title></circle>
+<circle cx="710" cy="1019" r="7" class="hole"><title>G22</title></circle>
+<circle cx="770" cy="1019" r="7" class="hole"><title>H22</title></circle>
+<circle cx="830" cy="1019" r="7" class="hole"><title>I22</title></circle>
+<circle cx="890" cy="1019" r="8" class="esp-pin"><title>J22</title></circle>
+<text x="150" y="1062" class="row">23</text>
+<circle cx="220" cy="1058" r="10" class="used-wire"><title>A23: GND tap</title></circle>
+<circle cx="280" cy="1058" r="8" class="esp-pin"><title>B23</title></circle>
+<circle cx="340" cy="1058" r="7" class="hole"><title>C23</title></circle>
+<circle cx="400" cy="1058" r="7" class="hole"><title>D23</title></circle>
+<circle cx="460" cy="1058" r="7" class="hole"><title>E23</title></circle>
+<circle cx="650" cy="1058" r="7" class="hole"><title>F23</title></circle>
+<circle cx="710" cy="1058" r="7" class="hole"><title>G23</title></circle>
+<circle cx="770" cy="1058" r="7" class="hole"><title>H23</title></circle>
+<circle cx="830" cy="1058" r="7" class="hole"><title>I23</title></circle>
+<circle cx="890" cy="1058" r="8" class="esp-pin"><title>J23</title></circle>
+<text x="150" y="1101" class="row">24</text>
+<circle cx="220" cy="1097" r="7" class="hole"><title>A24</title></circle>
+<circle cx="280" cy="1097" r="8" class="esp-pin"><title>B24</title></circle>
+<circle cx="340" cy="1097" r="7" class="hole"><title>C24</title></circle>
+<circle cx="400" cy="1097" r="7" class="hole"><title>D24</title></circle>
+<circle cx="460" cy="1097" r="7" class="hole"><title>E24</title></circle>
+<circle cx="650" cy="1097" r="7" class="hole"><title>F24</title></circle>
+<circle cx="710" cy="1097" r="7" class="hole"><title>G24</title></circle>
+<circle cx="770" cy="1097" r="7" class="hole"><title>H24</title></circle>
+<circle cx="830" cy="1097" r="7" class="hole"><title>I24</title></circle>
+<circle cx="890" cy="1097" r="8" class="esp-pin"><title>J24</title></circle>
+<text x="150" y="1140" class="row">25</text>
+<circle cx="220" cy="1136" r="7" class="hole"><title>A25</title></circle>
+<circle cx="280" cy="1136" r="7" class="hole"><title>B25</title></circle>
+<circle cx="340" cy="1136" r="7" class="hole"><title>C25</title></circle>
+<circle cx="400" cy="1136" r="7" class="hole"><title>D25</title></circle>
+<circle cx="460" cy="1136" r="7" class="hole"><title>E25</title></circle>
+<circle cx="650" cy="1136" r="7" class="hole"><title>F25</title></circle>
+<circle cx="710" cy="1136" r="7" class="hole"><title>G25</title></circle>
+<circle cx="770" cy="1136" r="7" class="hole"><title>H25</title></circle>
+<circle cx="830" cy="1136" r="7" class="hole"><title>I25</title></circle>
+<circle cx="890" cy="1136" r="7" class="hole"><title>J25</title></circle>
+<text x="150" y="1179" class="row">26</text>
+<circle cx="220" cy="1175" r="7" class="hole"><title>A26</title></circle>
+<circle cx="280" cy="1175" r="7" class="hole"><title>B26</title></circle>
+<circle cx="340" cy="1175" r="7" class="hole"><title>C26</title></circle>
+<circle cx="400" cy="1175" r="7" class="hole"><title>D26</title></circle>
+<circle cx="460" cy="1175" r="7" class="hole"><title>E26</title></circle>
+<circle cx="650" cy="1175" r="7" class="hole"><title>F26</title></circle>
+<circle cx="710" cy="1175" r="7" class="hole"><title>G26</title></circle>
+<circle cx="770" cy="1175" r="7" class="hole"><title>H26</title></circle>
+<circle cx="830" cy="1175" r="7" class="hole"><title>I26</title></circle>
+<circle cx="890" cy="1175" r="7" class="hole"><title>J26</title></circle>
+<text x="150" y="1218" class="row">27</text>
+<circle cx="220" cy="1214" r="7" class="hole"><title>A27</title></circle>
+<circle cx="280" cy="1214" r="7" class="hole"><title>B27</title></circle>
+<circle cx="340" cy="1214" r="7" class="hole"><title>C27</title></circle>
+<circle cx="400" cy="1214" r="7" class="hole"><title>D27</title></circle>
+<circle cx="460" cy="1214" r="7" class="hole"><title>E27</title></circle>
+<circle cx="650" cy="1214" r="7" class="hole"><title>F27</title></circle>
+<circle cx="710" cy="1214" r="7" class="hole"><title>G27</title></circle>
+<circle cx="770" cy="1214" r="7" class="hole"><title>H27</title></circle>
+<circle cx="830" cy="1214" r="7" class="hole"><title>I27</title></circle>
+<circle cx="890" cy="1214" r="7" class="hole"><title>J27</title></circle>
+<text x="150" y="1257" class="row">28</text>
+<circle cx="220" cy="1253" r="7" class="hole"><title>A28</title></circle>
+<circle cx="280" cy="1253" r="7" class="hole"><title>B28</title></circle>
+<circle cx="340" cy="1253" r="7" class="hole"><title>C28</title></circle>
+<circle cx="400" cy="1253" r="7" class="hole"><title>D28</title></circle>
+<circle cx="460" cy="1253" r="7" class="hole"><title>E28</title></circle>
+<circle cx="650" cy="1253" r="7" class="hole"><title>F28</title></circle>
+<circle cx="710" cy="1253" r="7" class="hole"><title>G28</title></circle>
+<circle cx="770" cy="1253" r="7" class="hole"><title>H28</title></circle>
+<circle cx="830" cy="1253" r="7" class="hole"><title>I28</title></circle>
+<circle cx="890" cy="1253" r="7" class="hole"><title>J28</title></circle>
+<text x="150" y="1296" class="row">29</text>
+<circle cx="220" cy="1292" r="7" class="hole"><title>A29</title></circle>
+<circle cx="280" cy="1292" r="7" class="hole"><title>B29</title></circle>
+<circle cx="340" cy="1292" r="7" class="hole"><title>C29</title></circle>
+<circle cx="400" cy="1292" r="7" class="hole"><title>D29</title></circle>
+<circle cx="460" cy="1292" r="7" class="hole"><title>E29</title></circle>
+<circle cx="650" cy="1292" r="7" class="hole"><title>F29</title></circle>
+<circle cx="710" cy="1292" r="7" class="hole"><title>G29</title></circle>
+<circle cx="770" cy="1292" r="7" class="hole"><title>H29</title></circle>
+<circle cx="830" cy="1292" r="7" class="hole"><title>I29</title></circle>
+<circle cx="890" cy="1292" r="7" class="hole"><title>J29</title></circle>
+<text x="150" y="1335" class="row">30</text>
+<circle cx="220" cy="1331" r="7" class="hole"><title>A30</title></circle>
+<circle cx="280" cy="1331" r="7" class="hole"><title>B30</title></circle>
+<circle cx="340" cy="1331" r="7" class="hole"><title>C30</title></circle>
+<circle cx="400" cy="1331" r="7" class="hole"><title>D30</title></circle>
+<circle cx="460" cy="1331" r="7" class="hole"><title>E30</title></circle>
+<circle cx="650" cy="1331" r="7" class="hole"><title>F30</title></circle>
+<circle cx="710" cy="1331" r="7" class="hole"><title>G30</title></circle>
+<circle cx="770" cy="1331" r="7" class="hole"><title>H30</title></circle>
+<circle cx="830" cy="1331" r="7" class="hole"><title>I30</title></circle>
+<circle cx="890" cy="1331" r="7" class="hole"><title>J30</title></circle>
+</g>
+<rect x="265" y="543" width="650" height="585" rx="25" class="blocked"/>
+<text x="590" y="790" text-anchor="middle" class="title" style="font-size:24px">ESP32 body</text>
+<text x="590" y="820" text-anchor="middle" class="label">rows 10–24: treat holes beneath body as inaccessible</text>
+<text x="590" y="846" text-anchor="middle" class="small">Header pins at B and J; USB-C connector toward row 24</text>
+<rect x="480" y="1125" width="220" height="75" rx="14" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+<text x="590" y="1170" text-anchor="middle" fill="#fff" class="label">USB-C</text>
+<circle cx="280" cy="902" r="10" class="esp-pin"><title>B19: GPIO27</title></circle><text x="296" y="907" class="small">B19 GPIO27</text>
+<circle cx="280" cy="1019" r="10" class="esp-pin"><title>B22: GPIO13</title></circle><text x="296" y="1024" class="small">B22 GPIO13</text>
+<circle cx="280" cy="1058" r="10" class="esp-pin"><title>B23: GND</title></circle><text x="296" y="1063" class="small">B23 GND</text>
+<g transform="translate(1050,140)">
+<rect x="0" y="0" width="300" height="1240" rx="14" class="card"/>
+<text x="20" y="34" class="head">Confirmed routes</text>
+<circle cx="28" cy="68" r="8" class="part"/><text x="45" y="73" class="small">component leg</text>
+<circle cx="28" cy="96" r="8" class="used-wire"/><text x="45" y="101" class="small">jumper end</text>
+<circle cx="28" cy="124" r="8" class="esp-pin"/><text x="45" y="129" class="small">ESP32 pin / body</text>
+<text x="20" y="178" class="label">LED circuit</text>
+<text x="20" y="204" class="small">A22 → D4 → LED long leg E4</text>
+<text x="20" y="228" class="small">LED short leg E5 → D5</text>
+<text x="20" y="252" class="small">220 Ω → C6/D6 → A23</text>
+<text x="20" y="276" class="small">ESP GPIO13 = B22; GND = B23</text>
+<text x="20" y="330" class="label">Button circuit</text>
+<text x="20" y="356" class="small">A19 → H3 → button F3 side</text>
+<text x="20" y="380" class="small">B19 = GPIO27</text>
+<text x="20" y="404" class="small">E6 → D1 → button E1 side</text>
+<text x="20" y="428" class="small">E6 is grounded through row 6</text>
+<text x="20" y="452" class="small">button legs: E1, E3, F1, F3</text>
+<text x="20" y="510" class="label">No-go / occupied</text>
+<text x="20" y="536" class="small">ESP covers rows 10–24.</text>
+<text x="20" y="560" class="small">C23 is not a usable hole.</text>
+<text x="20" y="584" class="small">USB-C blocks the row-24 end.</text>
+<text x="20" y="642" class="label">Full prototype status</text>
+<text x="20" y="668" class="small">Mic, amp, speaker, SD and</text>
+<text x="20" y="692" class="small">extra LEDs are not installed.</text>
+<text x="20" y="728" class="small">Their GPIO map is in</text>
+<text x="20" y="752" class="small">prototype-wiring-map.md.</text>
+<text x="20" y="798" class="small">This small board is not</text>
+<text x="20" y="822" class="small">verified for all modules.</text>
+<text x="20" y="868" class="small">Use the written map before</text>
+<text x="20" y="892" class="small">adding any planned wires.</text>
+</g></svg>

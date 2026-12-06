@@ -1,0 +1,25 @@
+name = "pipbox-relay"
+main = "telegram-worker.js"
+compatibility_date = "2026-09-25"
+
+[vars]
+TELEGRAM_BOT_USERNAME = "YOUR_BOT_USERNAME"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.traces]
+enabled = false
+
+# Copy to wrangler.toml after creating the Cloudflare resources. Replace
+# placeholders with actual IDs. Put BOX_A_TOKEN and BOX_B_TOKEN in Worker
+# secrets, never in this file.
+[[kv_namespaces]]
+binding = "AUDIO"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pipbox-messages"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
